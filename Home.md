@@ -79,7 +79,7 @@ Below the Endpoints from SeAT 0.x that should be considered for migration to to 
 - [ ] Character Info
 - [ ] Character Name (ID to Name Conversion)
 - [ ] Conquerable Station List (Includes Outposts)
-- [ ] Error List
+- [X] Error List
 - [ ] Factional Warfare Stats
 - [ ] Factional Warfare Top 100 Stats
 - [X] RefTypes List
