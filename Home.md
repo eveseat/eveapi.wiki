@@ -88,7 +88,7 @@ Below the Endpoints from SeAT 0.x that should be considered for migration to to 
 
 ## Map (5)
 - [ ] Factional Warfare Systems (Occupancy Map)
-- [ ] Jumps
+- [X] Jumps
 - [X] Kills
 - [X] Sovereignty
 - [ ] ~~Sovereignty Status (API disabled)~~
