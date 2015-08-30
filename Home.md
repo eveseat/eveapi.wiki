@@ -72,7 +72,7 @@ Below the Endpoints from SeAT 0.x that should be considered for migration to to 
 - [ ] Wallet Transactions
 
 ## Eve (13)
-- [ ] Alliance List
+- [X] Alliance List
 - [ ] Certificate Tree
 - [ ] Character Affiliation
 - [ ] Character ID (Name to ID Conversion)
