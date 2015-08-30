@@ -78,7 +78,7 @@ Below the Endpoints from SeAT 0.x that should be considered for migration to to 
 - [ ] Character ID (Name to ID Conversion)
 - [ ] Character Info
 - [ ] Character Name (ID to Name Conversion)
-- [ ] Conquerable Station List (Includes Outposts)
+- [X] Conquerable Station List (Includes Outposts)
 - [X] Error List
 - [ ] Factional Warfare Stats
 - [ ] Factional Warfare Top 100 Stats
@@ -89,9 +89,9 @@ Below the Endpoints from SeAT 0.x that should be considered for migration to to 
 ## Map (5)
 - [ ] Factional Warfare Systems (Occupancy Map)
 - [ ] Jumps
-- [ ] Kills
-- [ ] Sovereignty
-- [ ] Sovereignty Status (API disabled)
+- [X] Kills
+- [X] Sovereignty
+- [ ] ~~Sovereignty Status (API disabled)~~
 - [ ] Misc
 - [ ] Common Name
 - [ ] Image (ID to Character Portrait and Corporation/Alliance Logo)
