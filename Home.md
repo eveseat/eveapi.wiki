@@ -1,16 +1,6 @@
-Welcome to the eveapi wiki!
+# Welcome to the eveapi wiki!
 
-# Endpoint Development 
+## Current flow
+The high level current flow of things when a job enters the system can be seen below:
+![Flow](http://i.imgur.com/TPgha3P.png)
 
-Below the Endpoints that have not yet been implemented
-
-## Account
-- [ ] **Characters (List of)** https://neweden-dev.com/Account/Characters. Don't really see the point of this API
-
-## Character
-- [ ] **Blueprints** https://neweden-dev.com/Char/Blueprints
-- [ ] **CalendarEventAttendees** https://neweden-dev.com/Char/CalendarEventAttendees
-- [ ] **ContractBids** https://neweden-dev.com/Char/ContractBids
-- [ ] **IndustryJobsHistory** https://neweden-dev.com/Char/IndustryJobsHistory
-- [ ] **Locations** https://neweden-dev.com/Char/Locations
-- [ ] **Medals** https://neweden-dev.com/Char/Medals
